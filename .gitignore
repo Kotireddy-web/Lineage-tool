@@ -1,0 +1,93 @@
+# ========================
+# Python / Backend
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env.local
+
+# Environment variables (keep .env.example, ignore real secrets)
+.env
+*.env
+
+# SQLite database files
+*.db
+*.sqlite3
+
+# Pytest / Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# Alembic
+# Keep alembic/ tracked, just ignore generated artifacts if any
+
+# Logs
+*.log
+logs/
+
+# Temp / upload directories
+backend/temp_exports/
+backend/uploads_storage/
+
+# ========================
+# Node.js / Frontend
+# ========================
+node_modules/
+.next/
+out/
+dist/
+.DS_Store
+*.pem
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+
+# ========================
+# Docker
+# ========================
+.dockerignore
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.DS_Store
+Thumbs.db
+
+# ========================
+# OS
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
